@@ -1,0 +1,13 @@
+OrderID,Salesperson,Region,Product,Units,PricePerUnit
+1,Ali,Dhaka,Laptop,2,800
+2,Sara,Chittagong,Phone,5,300
+3,Rahim,Dhaka,Laptop,1,800
+4,Nadia,Sylhet,Tablet,3,450
+5,Karim,Dhaka,Phone,4,300
+6,Tania,Chittagong,Laptop,2,800
+7,Rafi,Sylhet,Phone,6,300
+8,Luna,Dhaka,Tablet,2,450
+9,Hasan,Dhaka,Laptop,3,800
+10,Mina,Chittagong,Phone,2,300
+11,Omar,Sylhet,Tablet,1,450
+12,Dina,Dhaka,Phone,3,300

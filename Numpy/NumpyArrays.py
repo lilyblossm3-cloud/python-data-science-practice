@@ -1,0 +1,10 @@
+import numpy as np
+a=np.array([10, 20, 30, 40, 50])
+b=np.zeros((2,6))
+c=np.arange(10,1,-1)
+d=np.linspace(0,100,7)
+print(a.shape)
+print(a.dtype)
+print(b)
+print(c)
+print(d)

@@ -1,0 +1,11 @@
+Name,Age,Marks,City,Passed
+Ali,22,78,Dhaka,True
+Sara,19,,Chittagong,False
+Rahim,21,91,Dhaka,True
+Nadia,20,55,,False
+Karim,23,83,Dhaka,True
+Jamal,21,40,Sylhet,False
+Tania,,88,Dhaka,True
+Rafi,22,72,Chittagong,True
+Luna,20,,Sylhet,False
+Hasan,24,95,Dhaka,True
